@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FAYE.TWI — The Weather Inside</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <main class="world" id="world" data-weather="cloudy" aria-label="Faye Tang digital garden">
+    <div class="weather-fx" aria-hidden="true"></div><div class="decor-layer" aria-hidden="true"><i class="soap s1"></i><i class="soap s2"></i><i class="soap s3"></i><i class="soap s4"></i><i class="soap s5"></i><i class="spark k1"></i><i class="spark k2"></i><i class="spark k3"></i><i class="butterfly"></i></div>
+    <button class="tree-hit" id="treeHit" type="button" aria-label="点击树进入 Faye 的数字花园"></button>
+    <div class="first-hint">click the tree</div>
+
+    <div class="after" aria-hidden="true">
+      <div class="mast"><div class="name">FAYE.TWI.com</div><div class="sub">ARCHIVE 2006 — / DIGITAL GARDEN</div></div>
+      <div class="top-actions">
+        <button class="glass-btn" id="langBtn" type="button">CN / EN</button>
+        <button class="glass-btn" id="soundBtn" type="button">SOUND ON</button>
+        <button class="profile-chip" id="profileBtn" type="button"><span class="avatar"></span><span><b id="profileName">FAYE TANG</b><br><small>ONLINE</small></span></button>
+      </div>
+      <div class="weather-note"><button id="weatherBtn" type="button">TODAY'S MOOD WEATHER</button><br><span id="weatherText">CLOUDY / LOW MOOD</span><br><span id="moodText">mood: a little unhappy</span><br>22°C<br><br><span id="clockText">2026 / 08 / 27<br>02 : 08 : 00</span></div>
+      <div class="artist-note">THE ARCHIVE<br>CHANGES<br>WITH ITS OWNER.</div>
+
+      <section class="home-card about-card" aria-label="个人介绍"><div class="win-head"><span>个人介绍 / ABOUT ME</span><span class="tiny-x">— ×</span></div><div class="about-content"><div class="portrait"></div><div>Hi, I'm Faye.<br>一个爱记录、爱观察、爱创作的人。<br>这里保存我的生活、作品和那些没有被分类的瞬间。</div></div></section>
+      <section class="home-card message-card" aria-label="评论留言"><div class="win-head"><button type="button" id="openBoard" style="border:0;background:transparent;color:inherit;padding:0;cursor:pointer">评论 / 留言　MESSAGE</button><span class="tiny-x">LIVE</span></div><div class="messages" id="homeMessages"></div><form class="message-compose" id="homeMessageForm"><input id="homeGuestName" maxlength="24" placeholder="名字 / Name" aria-label="留言名字"><input id="homeMessageInput" maxlength="180" placeholder="写下你的留言…" aria-label="留言内容"><button type="submit" aria-label="发送留言" title="发送留言">→</button></form><div class="message-status" id="homeMessageStatus" aria-live="polite"></div></section>
+      <button class="mini-player" id="miniPlayer" type="button" aria-label="打开音乐播放器"><div class="mini-cover"></div><div><b>Starlight</b><br><span>Faye Tang</span></div><div class="mini-wave"></div><div class="mini-controls">◀　▶　▶</div></button>
+    </div>
+
+    <div class="bubbles" aria-label="主导航">
+      <button class="bubble daily" data-open="daily" type="button"><span><i class="main-bubble-glyph folder"></i><strong>日常生活</strong><small>DAILY LIFE</small></span></button>
+      <button class="bubble works" data-open="works" type="button"><span><i class="main-bubble-glyph disc"></i><strong>作品</strong><small>WORKS</small></span></button>
+      <button class="bubble login" data-open="login" type="button"><span><i class="main-bubble-glyph user"></i><strong>用户登录</strong><small>USER LOGIN</small></span></button>
+      <button class="bubble secret" data-open="secret" type="button"><span><i class="main-bubble-glyph lock"></i><strong>秘密基地</strong><small>SECRET BASE</small></span></button>
+    </div>
+  </main>
+
+  <section class="panel-layer" id="panelLayer" aria-live="polite" aria-hidden="true">
+    <div class="veil" data-close></div>
+    <article class="panel" id="panel" role="dialog" aria-modal="true"></article>
+  </section>
+
+  <div class="burst" id="burst" aria-hidden="true"><div class="burst-bubble"></div><span class="shard s1"></span><span class="shard s2"></span><span class="shard s3"></span><span class="shard s4"></span><span class="shard s5"></span><span class="shard s6"></span><span class="drop-token d1"></span><span class="drop-token d2"></span><span class="drop-token d3"></span></div>
+  <div class="morph-stage" id="morphStage" aria-hidden="true"></div>
+  <section class="video-viewer" id="videoViewer" aria-hidden="true"><header class="video-viewer-head"><span id="videoViewerTitle">VIDEO ARCHIVE</span><button class="video-viewer-close" id="videoViewerClose" type="button" aria-label="关闭视频">×</button></header><div class="video-stage" id="videoStage"></div><div class="video-controls"><button id="videoPlay" type="button" aria-label="播放视频">▶</button><div class="video-progress"><span id="videoProgress"></span></div><span class="video-time" id="videoTime">00:00 / 00:28</span></div></section>
+  <div class="toast" id="toast"></div>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
